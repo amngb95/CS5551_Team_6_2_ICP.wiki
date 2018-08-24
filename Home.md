@@ -22,5 +22,9 @@ I have installed GITHUB Desktop of 64 bit Operating System for PULL,PUSH and COM
 
 I have Installed IONIC Software of Version CLI 4.1.1
 
+![NODE.JS](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/Node%20Js.png)
+
+I have installed java script framework node.js of version 10.9.0
+
 
 
