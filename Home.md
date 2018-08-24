@@ -12,7 +12,7 @@ CreatlyAccount has been created for UML Diagrams
 
 ![GIT SHELL](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/Git%20Shell.png)
 
-GIT Shell is used to PUSH,PULL and COMMIT the codes by using GIT commands
+GIT Shell is command prompt used to PUSH,PULL and COMMIT the codes by using GIT commands
 
 ![GITHUB DESKTOP](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/GitHubDesktop.png)
 
@@ -29,5 +29,9 @@ I have installed java script framework node.js of version 10.9.0
 ![WEB STORM](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/WebStorm.PNG)
 
 I have installed Web Storm IDE Platform of version 2018.2.2
+
+![ZEN HUB](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/ZenHub.png)
+
+I have installed ZenHub PlugIn
 
 
