@@ -32,6 +32,6 @@ I have installed Web Storm IDE Platform of version 2018.2.2
 
 ![ZEN HUB](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/ZenHub.png)
 
-I have installed ZenHub PlugIn
+I have installed ZenHub which is Agile Project Management for GIT HUB
 
 
