@@ -26,5 +26,8 @@ I have Installed IONIC Software of Version CLI 4.1.1
 
 I have installed java script framework node.js of version 10.9.0
 
+![WEB STORM](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/WebStorm.PNG)
+
+I have installed Web Storm IDE Platform of version 2018.2.2
 
 
