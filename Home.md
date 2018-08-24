@@ -13,3 +13,9 @@ CreatlyAccount has been created for UML Diagrams
 ![GIT SHELL](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/Git%20Shell.png)
 
 GIT Shell is used to PUSH,PULL and COMMIT the codes by using GIT commands
+
+![GITHUB DESKTOP](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/GitHubDesktop.png)
+
+I have installed GITHUB Desktop of 64 bit Operating System for PULL,PUSH and COMMIT
+
+
