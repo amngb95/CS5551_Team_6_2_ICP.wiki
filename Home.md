@@ -12,7 +12,7 @@ CreatlyAccount has been created for UML Diagrams
 
 ![GIT SHELL](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/Git%20Shell.png)
 
-GIT Shell is command prompt used to PUSH,PULL and COMMIT the codes by using GIT commands
+GIT Shell is command prompt used to PUSH,PULL and COMMIT the code changes by using GIT commands
 
 ![GITHUB DESKTOP](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/GitHubDesktop.png)
 
