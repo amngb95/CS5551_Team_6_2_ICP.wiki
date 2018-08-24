@@ -5,3 +5,7 @@ Android Studio software is Installed for doing the Android Project with Version 
 ![BRACKETS](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/Brackets.png)
 
 I have Installed Brackets Application of Version 1.13 for web Development
+
+![CREATLY](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/Creatly.png)
+
+CreatlyAccount has been created for UML Diagrams
