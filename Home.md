@@ -9,3 +9,7 @@ I have Installed Brackets Application of Version 1.13 for web Development
 ![CREATLY](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/Creatly.png)
 
 CreatlyAccount has been created for UML Diagrams
+
+![GIT SHELL](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP1/Documents/Git%20Shell.png)
+
+GIT Shell is used to PUSH,PULL and COMMIT the codes by using GIT commands
