@@ -8,7 +8,7 @@ class id : 34
 class id : 42
 
 # Objective
-The objective is that we need to create web Page having two text boxes(StateId,City) after giving the required input press the show weather button then page will display weather details of given city like Time,Temperature and Weather condition for next 5 hours.
+The objective is we need to create web Page to get the weather details of particular city and state for next 5 hours
 
 # Input
 StateId : CA
