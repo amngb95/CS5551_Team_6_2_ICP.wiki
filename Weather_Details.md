@@ -30,7 +30,7 @@ I have included two text boxes for stateId,city and get weather button to call A
 
 # Conclusion
 
-Finally web Page is Created for getting Weather details shown in output screen.
+Finally web Page is Created for getting Weather details shown in output screen Using Ajax.
 
 # References
 www.w3schools.com,https://api.wunderground.com,stackoverflow.com
