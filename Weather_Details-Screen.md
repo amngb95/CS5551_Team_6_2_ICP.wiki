@@ -12,6 +12,13 @@ StateId : CA
 City : San Diego
 
 # Output
+
+The below image is initial page of screen
+
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP2/Documentation/weatherdetails_initial%20Page.png)
+
+Final output screen Image is below
+
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP2/Documentation/Weather_Details.png)
 
 # Code Explanation
