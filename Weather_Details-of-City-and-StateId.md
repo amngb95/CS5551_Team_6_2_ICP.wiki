@@ -1,7 +1,9 @@
 # Team Details 
-1.Anvesh Mandadi
+1.Member name : Anvesh Mandadi
+class id : 34
 
-2.Jaya Prakash Ravella
+2.Member name : Jaya Prakash Ravella
+class id : 42
 
 # Objective
 The objective is that we need to create HTML Page having two text buttons(StateId,City) after giving the required input press the show weather button then page will display weather details of given city like Time,Temperature and Weather condition for next 5 hours.
