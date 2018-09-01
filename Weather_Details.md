@@ -26,11 +26,11 @@ Final output screen is below
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP2/Documentation/Weather_Details.png)
 
 # Code Explanation
-I have included two text boxes for stateId,city and get weather button to call AJAX Api.Once Ajax call is Succeed we will get the response of weather data which we need to display on Screen using Tabular format.
+I have included two text boxes for stateId,city and get weather button to call AngularJS Api.In AngularJS Api ng-model used to bind the input data from text field to variables and ng-repeat is used to dispaly the data.Once AngularJS call is Succeed we will get the response of weather data which we need to display on Screen using Tabular format.
 
 # Conclusion
 
-Finally web Page is Created for getting Weather details shown in output screen Using Ajax.
+Finally web Page is Created for getting Weather details shown in output screen Using AngularJS.
 
 # References
 www.w3schools.com,https://api.wunderground.com,stackoverflow.com
