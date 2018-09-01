@@ -31,3 +31,8 @@ I have included two text boxes for stateId,city and get weather button to call A
 # Conclusion
 
 Finally web Page is Created for getting Weather details shown in output screen.
+
+# References
+www.w3schools.com,https://api.wunderground.com,stackoverflow.com
+
+The below GitHub link is my Teammate(Jaya Prakash) Link please refer
