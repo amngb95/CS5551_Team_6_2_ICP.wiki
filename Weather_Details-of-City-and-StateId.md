@@ -25,3 +25,7 @@ Final output screen Image is below
 
 # Code Explanation
 First we need to give input values for stateId and city then press get weather button it will call getWeather() function where AJAX call will happened.In Ajax API call we need to pass two parameters dynamically then it will give the Response json of Hourly forecast from that json we need to retrive the Temprature,Time and weather Condition.Finally we need to display these three fields in Tabular format. 
+
+# Conclusion
+
+Finally Html Page is Created for getting Weather details shown in output image.
