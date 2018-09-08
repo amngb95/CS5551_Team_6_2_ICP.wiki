@@ -11,3 +11,7 @@ class id : 42
 The objective is we need to create web Page to display the details of Calories and Serving Weight in grams for InputType what we are giving and Use Watson Text to speech API to speak out the searched keyword.
 
 # Sample Input
+Input Type : Apples
+
+# Sample Output
+The below Screen 
