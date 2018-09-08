@@ -30,6 +30,8 @@ UI code has been developed using AngularJS and Bootstrap framework. HTML text el
 
 Angular Http call is implemented when the Request is sent to particular API then response will come from that API in form of json.AngularJS ng-model used to bing the input variables and ng-repeat is used to iterate and set the response values.
 
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP3/Source/AngularJS%20Part.PNG)
+
 # UI Validation
 
 UI validation is done if text box is empty then alert will be created to "Please Enter Valid Data" and one more validation is if we give some inappropriate input text then alert will be created as "Please Enter the correct Input type to get the Nutrition Details" 
