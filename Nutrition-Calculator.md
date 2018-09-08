@@ -17,3 +17,6 @@ Input Type : Apples
 
 The below image is initial screen of page
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP3/Source/Initial_Screen.PNG)
+
+The Final OutputScreen is below 
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP3/Source/Output_Screen.PNG) 
