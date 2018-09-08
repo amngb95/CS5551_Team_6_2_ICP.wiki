@@ -22,5 +22,7 @@ The Final OutputScreen is below
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP3/Source/Output_Screen.PNG) 
 
 # Code Explanation 
+# UI Part
 
-I have included two text boxes for stateId,city and get weather button to call AngularJS Api.In AngularJS Api ng-model used to bind the input data from text field to variables and ng-repeat is used to dispaly the data.Once AngularJS call is Succeed we will get the response of weather data which we need to display on Screen using Tabular format.
+
+UI code has been developed using AngularJS and Bootstrap framework. HTML text elements is used to get the input.
