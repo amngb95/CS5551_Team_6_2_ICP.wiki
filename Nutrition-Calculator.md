@@ -14,4 +14,5 @@ The objective is we need to create web Page to display the details of Calories a
 Input Type : Apples
 
 # Sample Output
-The below Screen 
+
+The below image is initial screen of page
