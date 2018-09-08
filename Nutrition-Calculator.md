@@ -26,6 +26,8 @@ The Final OutputScreen is below
 
 UI code has been developed using AngularJS and Bootstrap framework. HTML text elements is used to get the input.
 
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP3/Source/UI%20Part.PNG)
+
 # AngularJS 
 
 Angular Http call is implemented when the Request is sent to particular API then response will come from that API in form of json.AngularJS ng-model used to bing the input variables and ng-repeat is used to iterate and set the response values.
@@ -34,7 +36,7 @@ Angular Http call is implemented when the Request is sent to particular API then
 
 # UI Validation
 
-UI validation is done if text box is empty then alert will be created to "Please Enter Valid Data" and one more validation is if we give some inappropriate input text then alert will be created as "Please Enter the correct Input type to get the Nutrition Details" 
+UI validation is done if text box is empty then alert will be created to "Please Enter Valid Data" and one more validation is if we give some inappropriate input text then alert will be created as "Please Enter the correct Input type to get the Nutrition Details" .
 
 # Conclusion 
 Finally web page has been created to display the Calories and weight in grams for requested Input and also Watson Text to speech API to speak out the searched keyword.
