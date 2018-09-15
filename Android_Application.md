@@ -37,4 +37,9 @@ For LogOut Part we need to create the LogOut button.when the logout button click
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LogOut_Button.PNG)
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LogoutFunction.PNG)
 
+# Conclusion
+Finally,Android App is developed to Translate the text from source to Destination Language and also learn how to run the Application on Device.
+
+# References
+https://developer.android.com/training/basics/firstapp/creating-project
 
