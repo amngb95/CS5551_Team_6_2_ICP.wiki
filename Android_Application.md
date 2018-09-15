@@ -49,7 +49,7 @@ Differentiating the Linear, Framed, Relative & Constrained layouts.
 LinearLayout is a Layout in which elements will be organised in Horizantal or Vertical view.
 Framed Layout is designed to block the particular area on Screen.This layout is used to hold the child view because it is difficult to view different screens with out overlapping.
 Relative layout is used to view the child views in Relative Positions and also flexible.
-A ConstraintLayout is a ViewGroup which allows you to position and size widgets in a flexible way.
+Constrained layouts, it is similar to a Relative Layout in that it uses relations to position and size widgets, but has additional flexibility and is easier to use in the Layout Editor.
 
 Differentiating implicit and explicit intent.
 
