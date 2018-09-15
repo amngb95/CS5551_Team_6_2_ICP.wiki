@@ -15,3 +15,8 @@ Create an Android Application with Translate activity having two language dropdo
 
  In the Login Activity,change the UserName and Password to my Name(Anvesh).Code Snippet is below 
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LoginPage.PNG)
+
+## LogOut Part
+
+For LogOut Part we need to create the LogOut button.when the logout button clicked the logout() function will be called to take back the user to login page.
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LogOut_Button.PNG)
