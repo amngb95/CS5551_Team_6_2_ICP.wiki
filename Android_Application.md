@@ -16,8 +16,7 @@ Create an Android Application with Translate activity having two language dropdo
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LoginPage.PNG)
 
 Adding multiple language selection, In content_translate.xml file drag and dropped the two spinner containers one to select source and one to destination language. Added unique ID's to each of them as spinnerSrc and spinnerDest. 
-
-## LogOut Part
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/View.PNG)
 
 For LogOut Part we need to create the LogOut button.when the logout button clicked the logout() function will be called to take back the user to login page.
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LogOut_Button.PNG)
