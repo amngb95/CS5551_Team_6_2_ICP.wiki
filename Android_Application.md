@@ -13,3 +13,4 @@ Create an Android Application with Translate activity having two language dropdo
 # Code Explanation
 Login Part
 In the Login Activity change the UserName and Password to my Name(Anvesh).Code Snippet is below 
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LoginPage.PNG)
