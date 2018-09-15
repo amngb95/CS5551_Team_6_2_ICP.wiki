@@ -20,3 +20,4 @@ Create an Android Application with Translate activity having two language dropdo
 
 For LogOut Part we need to create the LogOut button.when the logout button clicked the logout() function will be called to take back the user to login page.
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LogOut_Button.PNG)
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LogoutFunction.PNG)
