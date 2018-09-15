@@ -47,7 +47,7 @@ https://developer.android.com/training/basics/firstapp/creating-project
 Differentiating the Linear, Framed, Relative & Constrained layouts.
 
 LinearLayout is a Layout in which elements will be organised in Horizantal or Vertical view.
-Framed Layout is designed to block the particular area on Screen.This layout is used to hold the child view because it is difficult to view different scrrens with out overlapping.
+Framed Layout is designed to block the particular area on Screen.This layout is used to hold the child view because it is difficult to view different screens with out overlapping.
 Relative layout is used to view the child views in Relative Positions and also flexible.
 A ConstraintLayout is a ViewGroup which allows you to position and size widgets in a flexible way.
 
@@ -56,4 +56,5 @@ Differentiating implicit and explicit intent.
 Explicit intents are used to call application activity whereas implicit intents are used to call system level activity to choose the target.
 
 Do the android apps have main() –Justify your answer in either case.
+
 There is no need of main() for android apps, In the case of Android, the Dalvik Virtual Machine is designed to find a class which is a subclass of Activity and which is set as a LAUNCHER to start the execution of the application from its onCreate() method, so there is no need of a main() method.
