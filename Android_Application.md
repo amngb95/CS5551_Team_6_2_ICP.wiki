@@ -11,10 +11,11 @@ class id : 42
 Create an Android Application with Translate activity having two language dropdowns so that the user will be able to select any available languages from source and the target language to be translated to and then Logout button is to be added to translate page to take back the user to login page.
 
 # Code Explanation
-## Login Part
 
  Change of credentials, The Thing I did is changing the validation logic, In LoginActivity.java --> checkCredentials() method rewrote the condition to other credentials.
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP4/Documents/LoginPage.PNG)
+
+Adding multiple language selection, In content_translate.xml file drag and dropped the two spinner containers one to select source and one to destination language. Added unique ID's to each of them as spinnerSrc and spinnerDest. 
 
 ## LogOut Part
 
