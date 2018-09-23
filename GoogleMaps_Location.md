@@ -7,4 +7,4 @@
 * class Id : 42
 
 # Objective
-The main purpose of the application is to display the users current address with latitude and longitude using the Google API
+The main purpose of the application is to display the users current address with latitude and longitude in android location using the Google API
