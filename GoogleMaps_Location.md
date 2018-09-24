@@ -26,5 +26,9 @@ To get the Latitude and longtitude of current location we used Geocoder module .
 After getting the latitude and longitude values pass those values to a function and add a marker to that particular location with latitude and longitude values.The following Screenshot is below 
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/MarkerPosition.PNG)
 
+# Output Screen
+After running app the initial screen is displayed as below 
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/Initial_Screen.png)
+
 # Conclusion
 Finally the users current location is displayed with latitude and longitude in Google maps using Android Application.
