@@ -13,7 +13,7 @@ The main purpose of the application is to display the users current address with
 First we need to create the Google API key to use in the application.The following screenshot is below 
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/Google%20Api%20Key.PNG)
 
-After creating the API Key we need to modify the API keys in AndroidManifest.xml, gradle.properties, google_maps_api.xml and also add the necessary permissions in the android manifest file in CameraApplication Project.
+After creating the API Key we need to modify the API keys in AndroidManifest.xml, gradle.properties, strings.xml and also add the necessary permissions in the android manifest file in CameraApplication Project.
 
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/Android_Manifest.PNG)
 
