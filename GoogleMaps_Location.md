@@ -20,7 +20,6 @@ After creating the API Key we need to modify the API keys in AndroidManifest.xml
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/Maps_Api.PNG)
 
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/gradleproperties.PNG)
-
 To get the Latitude and longtitude of current location we used Geocoder module .Check the necessary permissions whether the permissions has been granted or not and request for latitude and longitude of the current location.The following screenshot explains the same.
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/LatLong.PNG)
 
