@@ -34,3 +34,6 @@ In the above screen click the Display location button then it will shows the use
 
 # Conclusion
 Finally the users current location is displayed with latitude and longitude in Google maps using Android Application.
+
+Find the ICP partner Jaya Prakash(class id : 42) git hub link in the below section
+https://github.com/PrakashRavella/CS5551_Team_06_ICP/wiki/ICP5
