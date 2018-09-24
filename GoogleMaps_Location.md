@@ -27,8 +27,10 @@ After getting the latitude and longitude values pass those values to a function 
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/MarkerPosition.PNG)
 
 # Output Screen
-After running app the initial screen is displayed as below 
+After running app the initial screen is displayed as below
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/Initial_Screen.png)
+In the above screen click the Display location button then it will shows the user current address as below 
+![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP5/Documents/Output_LatLongitude.png)
 
 # Conclusion
 Finally the users current location is displayed with latitude and longitude in Google maps using Android Application.
