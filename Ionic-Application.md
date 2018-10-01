@@ -16,8 +16,8 @@ In Register page we need to put first name,last name,email and Password buttons
 https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP6/Documents/RegisterPage.PNG
 
 # Youtube link
-[https://www.youtube.com/watch?v=LSEWxQ-taHk&feature=youtu.be](youtube link)
+![](https://www.youtube.com/watch?v=LSEWxQ-taHk&feature=youtu.be)
 
-#Conclusion
+# Conclusion
 Finally sample Ionic app is created with login and Register pages.
 
