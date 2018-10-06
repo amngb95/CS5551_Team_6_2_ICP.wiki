@@ -37,4 +37,4 @@ Images which are uploaded in Android app using camera Plugin has been saved to d
 [https://www.youtube.com/watch?v=3TF3dpFQ1hQ&feature=youtu.be](https://www.youtube.com/watch?v=3TF3dpFQ1hQ&feature=youtu.be)
 
 # Conclusion
-Finally,Images are uploaded in Firebase database using Ionic Application.
+Finally,Ionic Application has been created to login,Register and Upload Images using FireBase also App is deployed to android.
