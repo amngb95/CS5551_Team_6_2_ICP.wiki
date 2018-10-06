@@ -31,3 +31,10 @@ Users which are created in firebase are shown below
 Images which are uploaded in Android app using camera Plugin has been saved to database which is shown below
 
 ![](https://github.com/amngb95/CS5551_Team_6_2_ICP/blob/master/ICP7/Documents/Firebase_Images.PNG)
+
+# YouTube Link
+
+[https://www.youtube.com/watch?v=3TF3dpFQ1hQ&feature=youtu.be](https://www.youtube.com/watch?v=3TF3dpFQ1hQ&feature=youtu.be)
+
+# Conclusion
+Finally,Images are uploaded are Firebase database using Ionic Application.
