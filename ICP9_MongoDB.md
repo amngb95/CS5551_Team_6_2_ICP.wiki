@@ -16,3 +16,10 @@ To establish the connection with Mongo database with application and do the crea
 
 # YouTube Link
 https://www.youtube.com/watch?v=LWaXPizPM_s&feature=youtu.be
+
+# Reference Link:
+https://mlab.com/home
+https://www.mongodb.com/download-center?jmp=nav
+https://docs.mongodb.com/manual/tutorial/install-mongodb-on-windows/#system-requirements
+https://expressjs.com/en/guide/routing.html
+https://www.tutorialspoint.com/articles/introducing-mean-stack-the-new-kid-on-block
