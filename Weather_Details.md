@@ -1,7 +1,7 @@
 # Team Details 
 1.Member name : Anvesh Mandadi
 
-class id : 34
+class id : 32
 
 2.Member name : Jaya Prakash Ravella
 
